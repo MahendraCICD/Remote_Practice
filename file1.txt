@@ -1,0 +1,3 @@
+Hello 
+This is your first file to check the tstus of 
+working direcory --> staging area -->> local repository
